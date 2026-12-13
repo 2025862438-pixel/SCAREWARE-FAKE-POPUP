@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kenali Scareware - Mockup Latihan</title>
+<style>
+  :root {
+    --bg: #f4f5f7;
+    --card-bg: #ffffff;
+    --text: #1a1d23;
+    --muted: #5b6270;
+    --accent: #c0392b;
+    --accent-bg: #fdecea;
+    --warn-border: #e67e22;
+    --safe-green: #1e8449;
+    --banner-bg: #111318;
+    --banner-text: #ffe16a;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .top-banner {
+    background: repeating-linear-gradient(45deg, var(--banner-bg), var(--banner-bg) 20px, #000 20px, #000 40px);
+    color: var(--banner-text);
+    text-align: center;
+    font-weight: 800;
+    padding: 14px 10px;
+    font-size: clamp(14px, 3vw, 20px);
+    border-bottom: 4px solid var(--accent);
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 24px 16px 60px; }
+  h1 { font-size: clamp(20px, 4vw, 28px); margin-bottom: 4px; }
+  p.lede { color: var(--muted); margin-top: 0; line-height: 1.5; }
+  .mockup-frame {
+    position: relative; margin: 28px 0 40px;
+    border: 3px dashed var(--accent); border-radius: 16px;
+    padding: 20px; background: var(--accent-bg);
+  }
+  .mockup-frame::before {
+    content: "⚠ TIRUAN / BUKAN SEBENAR ⚠";
+    position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+    background: var(--accent); color: #fff; font-weight: 700; font-size: 12px;
+    padding: 4px 14px; border-radius: 999px; white-space: nowrap;
+  }
+  .fake-popup {
+    background: linear-gradient(180deg, #e8eef5, #d6e0ec);
+    border: 2px solid #8a93a3; border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    max-width: 480px; margin: 0 auto; overflow: hidden;
+    font-family: Tahoma, Geneva, Verdana, sans-serif; color: #1a1a1a; position: relative;
+  }
+  .fake-titlebar {
+    background: linear-gradient(90deg, #1b3a6b, #2e5ca3);
+    color: #fff; padding: 8px 12px; font-size: 13px; font-weight: 600;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .fake-body { padding: 22px 20px; text-align: center; }
+  .fake-icon { font-size: 42px; margin-bottom: 8px; }
+  .fake-title { color: #c0392b; font-weight: 800; font-size: 17px; margin: 6px 0; }
+  .fake-text { font-size: 13px; line-height: 1.5; margin-bottom: 14px; }
+  .fake-countdown { font-weight: 700; color: #c0392b; margin-bottom: 14px; }
+  .fake-btn {
+    display: inline-block; background: #e74c3c; color: #fff;
+    padding: 10px 22px; border-radius: 6px; font-weight: 700; font-size: 13px;
+    border: none; margin-bottom: 6px;
+  }
+  .fake-number { font-size: 15px; font-weight: 800; color: #1b3a6b; }
+  .watermark-strip {
+    position: absolute; bottom: 6px; left: 0; right: 0; text-align: center;
+    font-size: 10px; letter-spacing: 1px; color: #c0392b; font-weight: 700; opacity: 0.85;
+  }
+  .flags { margin-top: 28px; }
+  .flags h2 { font-size: 18px; margin-bottom: 14px; }
+  .flag-item {
+    display: flex; gap: 12px; background: var(--card-bg);
+    border-left: 4px solid var(--warn-border); border-radius: 8px;
+    padding: 12px 14px; margin-bottom: 10px;
+  }
+  .flag-num { font-weight: 800; color: var(--warn-border); min-width: 22px; }
+  .flag-body b { display: block; margin-bottom: 2px; }
+  .flag-body span { color: var(--muted); font-size: 14px; }
+  .dos {
+    margin-top: 32px; background: var(--card-bg); border-radius: 12px;
+    padding: 18px 18px; border-left: 4px solid var(--safe-green);
+  }
+  .dos h2 { margin-top: 0; font-size: 18px; color: var(--safe-green); }
+  .dos ul { margin: 0; padding-left: 20px; line-height: 1.7; font-size: 14px; }
+  footer { margin-top: 36px; text-align: center; font-size: 12px; color: var(--muted); }
+</style>
+</head>
+<body>
+  <div class="top-banner">🚫  — AMARAN PERANTI ANDA DALAM BAHAYA 🚫</div>
+  <div class="wrap">
+    <h1> Popup Scareware</h1>
+    <p class="lede">Mockup statik di bawah menunjukkan rupa popup "scareware" palsu yang lazim digunakan penipu untuk menakutkan mangsa. Ia <b>bukan</b> popup berfungsi — ia hanya gambar rajah untuk tujuan latihan kesedaran keselamatan.</p>
+    <div class="mockup-frame">
+      <div class="fake-popup">
+        <div class="fake-titlebar">
+          <span>⚠ Amaran Keselamatan Sistem</span>
+          <span>✕</span>
+        </div>
+        <div class="fake-body">
+          <div class="fake-icon">⚠️</div>
+          <div class="fake-title">AMARAN! Komputer Anda Dijangkiti Virus</div>
+          <div class="fake-text">Kami mengesan 5 ancaman berbahaya pada peranti anda. Data peribadi dan maklumat bank anda berisiko dicuri.</div>
+          <div class="fake-countdown">Sila bertindak dalam: 04:59</div>
+          <button class="fake-btn">BERSIHKAN SEKARANG</button>
+          <div class="fake-text">Hubungi Sokongan Teknikal:</div>
+          <div class="fake-number">1-800-XXX-XXXX</div>
+        </div>
+        <div class="watermark-strip">— MOCKUP LATIHAN, BUKAN SEBENAR —</div>
+      </div>
+    </div>
+    <div class="flags">
+      <h2>🔍 Tanda-tanda Bahaya (Red Flags)</h2>
+      <div class="flag-item"><div class="flag-num">1</div><div class="flag-body"><b>Bahasa yang menakutkan & mendesak</b><span>Perkataan seperti "AMARAN", "virus dikesan" direka untuk cetuskan panik.</span></div></div>
+      <div class="flag-item"><div class="flag-num">2</div><div class="flag-body"><b>Countdown timer</b><span>Jam detik ke bawah memberi tekanan masa palsu.</span></div></div>
+      <div class="flag-item"><div class="flag-num">3</div><div class="flag-body"><b>Nombor "sokongan teknikal"</b><span>Nombor generik yang bukan daripada syarikat sebenar.</span></div></div>
+      <div class="flag-item"><div class="flag-num">4</div><div class="flag-body"><b>Butang "Bersihkan Sekarang"</b><span>Klik biasanya muat turun malware sebenar.</span></div></div>
+      <div class="flag-item"><div class="flag-num">5</div><div class="flag-body"><b>Reka bentuk tiruan sistem</b><span>Warna/ikon menyerupai amaran sistem sebenar.</span></div></div>
+    </div>
+    <div class="dos">
+      <h2>✅ Respons Blue Team / Pengguna</h2>
+      <ul>
+        <li>Jangan klik mana-mana butang — tutup tab/browser terus.</li>
+        <li>Jangan telefon nombor yang ditunjukkan.</li>
+        <li>Semak URL guna VirusTotal sebelum melawat semula.</li>
+        <li>Laporkan kepada pasukan IT/keselamatan.</li>
+        <li>Latih pengguna kenal ciri-ciri di atas secara berkala.</li>
+      </ul>
+    </div>
+    <footer>Halaman ini dibina untuk tujuan pendidikan keselamatan siber sahaja. Dilarang menggunakan reka bentuk ini untuk menipu atau menakutkan sesiapa.</footer>
+  </div>
+</body>
+</html>
